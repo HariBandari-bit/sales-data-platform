@@ -1,0 +1,4 @@
+alerts:
+  - pipeline_failure: {notify: data-team, after_retries: true}
+  - late_data: {sla: "07:00", notify: data-team}
+  - row_count_drop: {threshold_percent: 50}
