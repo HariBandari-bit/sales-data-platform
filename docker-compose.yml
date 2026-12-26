@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:16
+    environment: {POSTGRES_DB: warehouse, POSTGRES_USER: data, POSTGRES_PASSWORD: data}
+    ports: ["5432:5432"]
+  airflow:
+    image: apache/airflow:2.9.0
+    command: standalone
+    ports: ["8080:8080"]
+    volumes: ["./src/dags:/opt/airflow/dags"]
