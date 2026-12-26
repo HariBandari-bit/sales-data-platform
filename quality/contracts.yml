@@ -1,0 +1,7 @@
+source: orders
+owner: data-team
+sla: daily by 7am
+columns:
+  order_id: {type: int, not_null: true, unique: true}
+  customer_id: {type: int, not_null: true}
+  amount: {type: decimal, min: 0}

@@ -1,0 +1,5 @@
+checks:
+  - not_null: [order_id, customer_id]
+  - unique: order_id
+  - freshness: {column: order_date, max_age_hours: 24}
+  - quarantine_bad_rows: true
